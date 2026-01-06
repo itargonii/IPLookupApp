@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_rest_message_fn">
+    <sys_rest_message_fn action="DELETE">
+        <authentication_type>inherit_from_parent</authentication_type>
+        <basic_auth_password/>
+        <basic_auth_profile/>
+        <basic_auth_user/>
+        <content/>
+        <function_name>Default GET</function_name>
+        <http_method>get</http_method>
+        <lock>false</lock>
+        <oauth2_profile/>
+        <protocol_name/>
+        <qualified_name>StockQuote [ Default GET ]</qualified_name>
+        <rest_endpoint>https://cloud.iexapis.com/stable/stock/{symbol}/quote</rest_endpoint>
+        <rest_message display_value="StockQuote">aecab3c193de7e50c0bbf5befaba100b</rest_message>
+        <sys_class_name>sys_rest_message_fn</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-06 10:13:39</sys_created_on>
+        <sys_id>062b73c193de7e50c0bbf5befaba108c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Default GET</sys_name>
+        <sys_package display_value="IPLookup" source="x_1794337_iplookup">76473709939e7e50c0bbf5befaba10dc</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="IPLookup">76473709939e7e50c0bbf5befaba10dc</sys_scope>
+        <sys_update_name>sys_rest_message_fn_062b73c193de7e50c0bbf5befaba108c</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-06 10:13:39</sys_updated_on>
+        <use_basic_auth>false</use_basic_auth>
+        <use_mid_server/>
+        <use_mutual_auth>false</use_mutual_auth>
+    </sys_rest_message_fn>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="IPLookup">76473709939e7e50c0bbf5befaba10dc</application>
+        <file_path/>
+        <instance_id>4fcb46d23bd4e6dc16e44a8aa4e45a21</instance_id>
+        <instance_name>dev300650</instance_name>
+        <name>sys_rest_message_fn_062b73c193de7e50c0bbf5befaba108c</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_rest_message_fn"><sys_rest_message_fn action="INSERT_OR_UPDATE"><authentication_type>inherit_from_parent</authentication_type><basic_auth_password/><basic_auth_profile/><basic_auth_user/><content/><function_name>Default GET</function_name><http_method>get</http_method><lock>false</lock><oauth2_profile/><protocol_name/><qualified_name>StockQuote [ Default GET ]</qualified_name><rest_endpoint>https://cloud.iexapis.com/stable/stock/{symbol}/quote</rest_endpoint><rest_message display_value="StockQuote">aecab3c193de7e50c0bbf5befaba100b</rest_message><sys_class_name>sys_rest_message_fn</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-01-06 10:13:39</sys_created_on><sys_id>062b73c193de7e50c0bbf5befaba108c</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Default GET</sys_name><sys_package display_value="IPLookup" source="x_1794337_iplookup">76473709939e7e50c0bbf5befaba10dc</sys_package><sys_policy/><sys_scope display_value="IPLookup">76473709939e7e50c0bbf5befaba10dc</sys_scope><sys_update_name>sys_rest_message_fn_062b73c193de7e50c0bbf5befaba108c</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-01-06 10:13:39</sys_updated_on><use_basic_auth>false</use_basic_auth><use_mid_server/><use_mutual_auth>false</use_mutual_auth></sys_rest_message_fn></record_update>]]></payload>
+        <payload_hash>1595490592</payload_hash>
+        <record_name>Default GET</record_name>
+        <reverted_from/>
+        <source>ba47fbcd939e7e50c0bbf5befaba10aa</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-06 10:13:39</sys_created_on>
+        <sys_id>862b73c193de7e50c0bbf5befaba108e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19b92cc46500000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-06 10:13:39</sys_updated_on>
+        <type>HTTP Method</type>
+        <update_guid>8a2b73c161de7e50a0b194235135418d</update_guid>
+        <update_guid_history>8a2b73c161de7e50a0b194235135418d:1595490592</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-06 10:26:34</sys_created_on>
+        <sys_db_object display_value="" name="sys_rest_message_fn">sys_rest_message_fn</sys_db_object>
+        <sys_id>29c6c6a8570640148e00e0ff6adf3f90</sys_id>
+        <sys_metadata>062b73c193de7e50c0bbf5befaba108c</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Default GET</sys_name>
+        <sys_package display_value="IPLookup" source="x_1794337_iplookup">76473709939e7e50c0bbf5befaba10dc</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="IPLookup">76473709939e7e50c0bbf5befaba10dc</sys_scope>
+        <sys_scope_delete display_value="">064bf8bd5a0c49d292887f6298f07599</sys_scope_delete>
+        <sys_update_name>sys_rest_message_fn_062b73c193de7e50c0bbf5befaba108c</sys_update_name>
+        <sys_update_version display_value="sys_rest_message_fn_062b73c193de7e50c0bbf5befaba108c">862b73c193de7e50c0bbf5befaba108e</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-06 10:26:34</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>
